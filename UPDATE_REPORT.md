@@ -1,6 +1,6 @@
-# Update report 2026-11-30
+# Update report 2026-12-07
 
-Flutter stable 3.50.1 / Dart 3.14.0. Skills indexed: 6. Breaking-change entries: 60.
+Flutter stable 3.50.2 / Dart 3.14.2. Skills indexed: 6. Breaking-change entries: 62.
 
 ## Action needed
 
@@ -12,13 +12,10 @@ Flutter stable 3.50.1 / Dart 3.14.0. Skills indexed: 6. Breaking-change entries:
 - .claude/skills/flutter-testing/SKILL.md: `alchemist 0.14` but pub.dev latest is 0.15.0
 
 ### Package version bumps since last run (check changelogs of majors only)
-- flutter_bloc: 9.1.1 → 9.1.2
-- bloc: 9.2.1 → 9.2.2
-- bloc_test: 10.0.0 → 10.0.1
-- bloc_concurrency: 0.3.0 → 0.3.1
-- dart_mappable: 4.10.0 → 4.11.0
-- go_router: 18.1.4 → 18.1.5
-- patrol: 4.11.0 → 4.12.0
+- hydrated_bloc: 11.0.0 → 11.0.1
+- very_good_analysis: 11.0.0 → 11.1.0
+- cached_network_image: 4.0.7 → 4.1.1
+- melos: 8.10.1 → 8.10.2
 
 ### Source docs changed (read ONLY these, with `git diff --no-index` or a diff tool)
 - changed: sources/bloc/docs__architecture.md
@@ -50,7 +47,6 @@ Flutter stable 3.50.1 / Dart 3.14.0. Skills indexed: 6. Breaking-change entries:
 - changed: sources/flutter/app-architecture__design-patterns.md
 - changed: sources/flutter/app-architecture__guide.md
 - changed: sources/flutter/app-architecture__recommendations.md
-- changed: sources/flutter/app-architecture__recommendations_table.yml
 - changed: sources/flutter/data-and-backend__state-mgmt__ephemeral-vs-app.md
 - changed: sources/flutter/data-and-backend__state-mgmt__options.md
 - changed: sources/flutter/perf__app-size.md
@@ -60,9 +56,7 @@ Flutter stable 3.50.1 / Dart 3.14.0. Skills indexed: 6. Breaking-change entries:
 - changed: sources/flutter/perf__rendering-performance.md
 - changed: sources/flutter/release__whats-new.md
 - changed: sources/flutter/testing__overview.md
-- changed: sources/flutter_breaking/material-ui-and-cupertino-ui.md
-- changed: sources/flutter_breaking/uiscenedelegate.md
-- changed: sources/flutter_breaking/updated-material-3-progress-indicators.md
+- changed: sources/flutter_breaking/_index.json
 - changed: sources/flutter_compass_app/command.dart
 - changed: sources/flutter_compass_app/result.dart
 - changed: sources/riverpod/3.0_migration.md
@@ -98,4 +92,6 @@ Flutter stable 3.50.1 / Dart 3.14.0. Skills indexed: 6. Breaking-change entries:
 - changed: sources/vgv/development__ui__layouts.md
 - changed: sources/vgv/development__ui__widgets.md
 - changed: sources/vgv/general-practices__security_in_mobile_apps.md
+- new: sources/flutter_breaking/android-build-tool-minimum-versions.md
+- new: sources/flutter_breaking/flutter-gradle-plugin-variant-api.md
 

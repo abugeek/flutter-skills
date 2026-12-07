@@ -1,6 +1,6 @@
 # Flutter breaking changes & migrations (generated)
 
-Generated 2026-11-30 from docs.flutter.dev/release/breaking-changes by `update.py`. Do not edit by hand.
+Generated 2026-12-07 from docs.flutter.dev/release/breaking-changes by `update.py`. Do not edit by hand.
 Run `dart fix --apply` first (column `dart fix`), then fix the rest manually.
 
 ## 3.50 · Added `enabled` to `DropdownButtonFormField` and made `onChanged` optional
@@ -14,6 +14,11 @@ onChanged: null, // This was the only way to disable it.
 // after
 enabled: false,
 ```
+
+## 3.50 · Flutter Gradle Plugin uses the Android Gradle Plugin Variant API
+dart fix: unstated · https://docs.flutter.dev/release/breaking-changes/flutter-gradle-plugin-variant-api
+
+The examples below use Kotlin DSL (`build.gradle.kts`), though the same AGP [Variant API][] works in Groovy `build.gradle` files. In Groovy, append `.INSTANCE` to Kotlin object references (for example, `SingleArtifact.APK.INSTANCE`).
 
 ## 3.50 · Migrate to standalone `material_ui` and `cupertino_ui` packages
 dart fix: no · https://docs.flutter.dev/release/breaking-changes/material-ui-and-cupertino-ui
@@ -39,6 +44,11 @@ MaterialApp(
   // ...
 );
 ```
+
+## 3.50 · Raised minimum Android build tool versions
+dart fix: unstated · https://docs.flutter.dev/release/breaking-changes/android-build-tool-minimum-versions
+
+Flutter 3.50 requires Android Gradle Plugin 9.1.1, Gradle 9.3.1,
 
 ## 3.50 · Restrict Android engine flags in release mode
 dart fix: unstated · https://docs.flutter.dev/release/breaking-changes/restrict-android-engine-flags-release-mode
