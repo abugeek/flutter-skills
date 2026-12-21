@@ -1,4 +1,4 @@
-# Update report 2026-12-15
+# Update report 2026-12-21
 
 Flutter stable 3.50.3 / Dart 3.14.3. Skills indexed: 6. Breaking-change entries: 62.
 
@@ -12,19 +12,14 @@ Flutter stable 3.50.3 / Dart 3.14.3. Skills indexed: 6. Breaking-change entries:
 - .claude/skills/flutter-testing/SKILL.md: `alchemist 0.14` but pub.dev latest is 0.15.0
 
 ### Package version bumps since last run (check changelogs of majors only)
-- flutter_bloc: 9.1.2 → 9.1.3
-- bloc: 9.2.2 → 9.2.3
-- bloc_test: 10.0.1 → 10.0.2
-- bloc_concurrency: 0.3.1 → 0.3.2
-- hydrated_bloc: 11.0.1 → 11.0.2
-- provider: 6.1.5+1 → 6.1.6
-- http: 1.6.0 → 1.7.0
-- go_router: 18.1.5 → 18.2.1
-- drift: 2.35.4 → 2.36.0
-- sqflite: 2.4.6 → 2.4.7
-- hive_ce: 2.24.0 → 2.25.0
-- mockito: 5.8.1 → 5.9.0
-- melos: 8.10.2 → 8.11.0
+- flutter_bloc: 9.1.3 → 9.1.4
+- mobx: 2.7.0 → 2.8.1
+- flutter_mobx: 2.4.0 → 2.5.1
+- sqflite: 2.4.7 → 2.4.8
+- hive_ce: 2.25.0 → 2.25.1
+- mockito: 5.9.0 → 5.9.1
+- cached_network_image: 4.1.1 → 4.1.2
+- melos: 8.11.0 → 8.11.1
 
 ### Source docs changed (read ONLY these, with `git diff --no-index` or a diff tool)
 - changed: sources/bloc/docs__architecture.md
@@ -65,7 +60,6 @@ Flutter stable 3.50.3 / Dart 3.14.3. Skills indexed: 6. Breaking-change entries:
 - changed: sources/flutter/perf__rendering-performance.md
 - changed: sources/flutter/release__whats-new.md
 - changed: sources/flutter/testing__overview.md
-- changed: sources/flutter_breaking/material-ui-and-cupertino-ui.md
 - changed: sources/flutter_compass_app/command.dart
 - changed: sources/flutter_compass_app/result.dart
 - changed: sources/riverpod/3.0_migration.md
