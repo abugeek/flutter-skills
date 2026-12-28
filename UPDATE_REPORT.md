@@ -1,6 +1,6 @@
-# Update report 2026-12-21
+# Update report 2026-12-28
 
-Flutter stable 3.50.3 / Dart 3.14.3. Skills indexed: 6. Breaking-change entries: 62.
+Flutter stable 3.50.4 / Dart 3.14.4. Skills indexed: 6. Breaking-change entries: 62.
 
 ## Action needed
 
@@ -12,14 +12,8 @@ Flutter stable 3.50.3 / Dart 3.14.3. Skills indexed: 6. Breaking-change entries:
 - .claude/skills/flutter-testing/SKILL.md: `alchemist 0.14` but pub.dev latest is 0.15.0
 
 ### Package version bumps since last run (check changelogs of majors only)
-- flutter_bloc: 9.1.3 → 9.1.4
-- mobx: 2.7.0 → 2.8.1
-- flutter_mobx: 2.4.0 → 2.5.1
-- sqflite: 2.4.7 → 2.4.8
-- hive_ce: 2.25.0 → 2.25.1
-- mockito: 5.9.0 → 5.9.1
-- cached_network_image: 4.1.1 → 4.1.2
-- melos: 8.11.0 → 8.11.1
+- dio: 5.11.1 → 5.12.0
+- hive_ce: 2.25.1 → 2.27.0
 
 ### Source docs changed (read ONLY these, with `git diff --no-index` or a diff tool)
 - changed: sources/bloc/docs__architecture.md
@@ -60,6 +54,7 @@ Flutter stable 3.50.3 / Dart 3.14.3. Skills indexed: 6. Breaking-change entries:
 - changed: sources/flutter/perf__rendering-performance.md
 - changed: sources/flutter/release__whats-new.md
 - changed: sources/flutter/testing__overview.md
+- changed: sources/flutter_breaking/default-abi-filters-android.md
 - changed: sources/flutter_compass_app/command.dart
 - changed: sources/flutter_compass_app/result.dart
 - changed: sources/riverpod/3.0_migration.md
